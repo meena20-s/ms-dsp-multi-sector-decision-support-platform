@@ -1,20 +1,41 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Multi-Sector Decision Support Platform (MS-DSP)
 
-# Run and deploy your AI Studio app
+A decision-support application designed to analyze development projects across multiple sectors, including education, healthcare, and infrastructure.
 
-This contains everything you need to run your app locally.
-
-View your app in AI Studio: https://ai.studio/apps/10de402a-86c2-4b81-bb8c-1adf74bc223f
+## Features
+- Budget simulation and data processing
+- SROI-based impact forecasting
+- Interactive dashboards and data visualization
+- Automated PDF report generation
+- Gemini-powered voice assistance
 
 ## Run Locally
 
-**Prerequisites:**  Node.js
+**Prerequisites:** Node.js and Python
 
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/meena20-s/ms-dsp-multi-sector-decision-support-platform.git
+   ```
+2. Navigate to the project folder:
+   ```bash
+   cd ms-dsp-multi-sector-decision-support-platform
+   ```
+3. Install dependencies:
+   ```bash
+   npm install
+   ```
+4. Configure the required environment variables in your local environment file.
+5. Start the application:
+   ```bash
+   npm run dev
+   ```
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Technologies Used
+- Python
+- JavaScript
+- SQLite
+- Pandas and NumPy
+- REST APIs
+- Chart.js
+- Gemini API
