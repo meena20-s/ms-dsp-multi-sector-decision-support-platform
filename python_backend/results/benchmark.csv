@@ -1,0 +1,521 @@
+village_id,village_name,sector_count,sectors,naive_sroi,adjusted_sroi,inflation_pct,overlap_count
+V001,Hosur,2,Rural Roads | Drinking Water,2.96,2.96,0.0,0
+V001,Hosur,2,Rural Roads | Micro-Irrigation,3.09,2.48,24.6,1
+V001,Hosur,2,Rural Roads | Solar Microgrids,2.77,2.77,0.0,0
+V001,Hosur,2,Rural Roads | Cold Storage,3.01,2.33,29.2,2
+V001,Hosur,2,Drinking Water | Micro-Irrigation,3.07,2.82,8.9,1
+V001,Hosur,2,Drinking Water | Solar Microgrids,2.74,2.52,8.7,2
+V001,Hosur,2,Drinking Water | Cold Storage,2.99,2.99,0.0,0
+V001,Hosur,2,Micro-Irrigation | Solar Microgrids,2.88,2.88,0.0,1
+V001,Hosur,2,Micro-Irrigation | Cold Storage,3.13,2.47,26.7,1
+V001,Hosur,2,Solar Microgrids | Cold Storage,2.8,2.8,0.0,0
+V001,Hosur,3,Rural Roads | Drinking Water | Micro-Irrigation,3.04,2.46,23.6,2
+V001,Hosur,3,Rural Roads | Drinking Water | Solar Microgrids,2.82,2.68,5.2,2
+V001,Hosur,3,Rural Roads | Drinking Water | Cold Storage,2.99,2.53,18.2,2
+V001,Hosur,3,Rural Roads | Micro-Irrigation | Solar Microgrids,2.91,2.5,16.4,2
+V001,Hosur,3,Rural Roads | Micro-Irrigation | Cold Storage,3.08,1.92,60.4,2
+V001,Hosur,3,Rural Roads | Solar Microgrids | Cold Storage,2.86,2.41,18.7,2
+V001,Hosur,3,Drinking Water | Micro-Irrigation | Solar Microgrids,2.9,2.49,16.5,2
+V001,Hosur,3,Drinking Water | Micro-Irrigation | Cold Storage,3.06,2.46,24.4,2
+V001,Hosur,3,Drinking Water | Solar Microgrids | Cold Storage,2.84,2.7,5.2,2
+V001,Hosur,3,Micro-Irrigation | Solar Microgrids | Cold Storage,2.94,2.5,17.6,2
+V001,Hosur,4,Rural Roads | Drinking Water | Micro-Irrigation | Solar Microgrids,2.92,2.3,27.0,3
+V001,Hosur,4,Rural Roads | Drinking Water | Micro-Irrigation | Cold Storage,3.04,2.05,48.3,3
+V001,Hosur,4,Rural Roads | Drinking Water | Solar Microgrids | Cold Storage,2.88,2.43,18.5,4
+V001,Hosur,4,Rural Roads | Micro-Irrigation | Solar Microgrids | Cold Storage,2.95,2.08,41.8,3
+V001,Hosur,4,Drinking Water | Micro-Irrigation | Solar Microgrids | Cold Storage,2.94,2.3,27.8,3
+V001,Hosur,5,Rural Roads | Drinking Water | Micro-Irrigation | Solar Microgrids | Cold Storage,2.94,2.0,47.0,4
+V002,Belatur,2,Rural Roads | Drinking Water,2.94,2.94,0.0,0
+V002,Belatur,2,Rural Roads | Micro-Irrigation,2.84,2.01,41.3,1
+V002,Belatur,2,Rural Roads | Solar Microgrids,2.03,2.03,0.0,0
+V002,Belatur,2,Rural Roads | Cold Storage,2.35,1.47,59.9,2
+V002,Belatur,2,Drinking Water | Micro-Irrigation,3.48,2.9,20.0,1
+V002,Belatur,2,Drinking Water | Solar Microgrids,2.68,1.95,37.4,2
+V002,Belatur,2,Drinking Water | Cold Storage,2.99,2.99,0.0,0
+V002,Belatur,2,Micro-Irrigation | Solar Microgrids,2.57,2.56,0.4,1
+V002,Belatur,2,Micro-Irrigation | Cold Storage,2.89,2.01,43.8,1
+V002,Belatur,2,Solar Microgrids | Cold Storage,2.08,2.08,0.0,0
+V002,Belatur,3,Rural Roads | Drinking Water | Micro-Irrigation,3.09,2.15,43.7,2
+V002,Belatur,3,Rural Roads | Drinking Water | Solar Microgrids,2.55,2.07,23.2,2
+V002,Belatur,3,Rural Roads | Drinking Water | Cold Storage,2.76,2.18,26.6,2
+V002,Belatur,3,Rural Roads | Micro-Irrigation | Solar Microgrids,2.48,1.92,29.2,2
+V002,Belatur,3,Rural Roads | Micro-Irrigation | Cold Storage,2.69,1.34,100.7,2
+V002,Belatur,3,Rural Roads | Solar Microgrids | Cold Storage,2.15,1.57,36.9,2
+V002,Belatur,3,Drinking Water | Micro-Irrigation | Solar Microgrids,2.91,2.13,36.6,2
+V002,Belatur,3,Drinking Water | Micro-Irrigation | Cold Storage,3.12,2.15,45.1,2
+V002,Belatur,3,Drinking Water | Solar Microgrids | Cold Storage,2.58,2.1,22.9,2
+V002,Belatur,3,Micro-Irrigation | Solar Microgrids | Cold Storage,2.51,1.92,30.7,2
+V002,Belatur,4,Rural Roads | Drinking Water | Micro-Irrigation | Solar Microgrids,2.76,1.76,56.8,3
+V002,Belatur,4,Rural Roads | Drinking Water | Micro-Irrigation | Cold Storage,2.91,1.61,80.7,3
+V002,Belatur,4,Rural Roads | Drinking Water | Solar Microgrids | Cold Storage,2.51,1.71,46.8,4
+V002,Belatur,4,Rural Roads | Micro-Irrigation | Solar Microgrids | Cold Storage,2.46,1.44,70.8,3
+V002,Belatur,4,Drinking Water | Micro-Irrigation | Solar Microgrids | Cold Storage,2.78,1.76,58.0,3
+V002,Belatur,5,Rural Roads | Drinking Water | Micro-Irrigation | Solar Microgrids | Cold Storage,2.68,1.41,90.1,4
+V003,Kadapa,2,Rural Roads | Drinking Water,2.79,2.79,0.0,0
+V003,Kadapa,2,Rural Roads | Micro-Irrigation,2.95,2.94,0.3,1
+V003,Kadapa,2,Rural Roads | Solar Microgrids,2.92,2.92,0.0,0
+V003,Kadapa,2,Rural Roads | Cold Storage,2.98,2.98,0.0,2
+V003,Kadapa,2,Drinking Water | Micro-Irrigation,2.92,2.9,0.7,1
+V003,Kadapa,2,Drinking Water | Solar Microgrids,2.89,2.89,0.0,2
+V003,Kadapa,2,Drinking Water | Cold Storage,2.95,2.95,0.0,0
+V003,Kadapa,2,Micro-Irrigation | Solar Microgrids,3.05,3.05,0.0,1
+V003,Kadapa,2,Micro-Irrigation | Cold Storage,3.1,3.03,2.3,1
+V003,Kadapa,2,Solar Microgrids | Cold Storage,3.07,3.07,0.0,0
+V003,Kadapa,3,Rural Roads | Drinking Water | Micro-Irrigation,2.89,2.87,0.7,2
+V003,Kadapa,3,Rural Roads | Drinking Water | Solar Microgrids,2.87,2.87,0.0,2
+V003,Kadapa,3,Rural Roads | Drinking Water | Cold Storage,2.91,2.91,0.0,2
+V003,Kadapa,3,Rural Roads | Micro-Irrigation | Solar Microgrids,2.97,2.97,0.0,2
+V003,Kadapa,3,Rural Roads | Micro-Irrigation | Cold Storage,3.01,2.65,13.6,2
+V003,Kadapa,3,Rural Roads | Solar Microgrids | Cold Storage,2.99,2.99,0.0,2
+V003,Kadapa,3,Drinking Water | Micro-Irrigation | Solar Microgrids,2.96,2.8,5.7,2
+V003,Kadapa,3,Drinking Water | Micro-Irrigation | Cold Storage,2.99,2.93,2.0,2
+V003,Kadapa,3,Drinking Water | Solar Microgrids | Cold Storage,2.97,2.97,0.0,2
+V003,Kadapa,3,Micro-Irrigation | Solar Microgrids | Cold Storage,3.08,3.03,1.7,2
+V003,Kadapa,4,Rural Roads | Drinking Water | Micro-Irrigation | Solar Microgrids,2.92,2.8,4.3,3
+V003,Kadapa,4,Rural Roads | Drinking Water | Micro-Irrigation | Cold Storage,2.95,2.67,10.5,3
+V003,Kadapa,4,Rural Roads | Drinking Water | Solar Microgrids | Cold Storage,2.93,2.93,0.0,4
+V003,Kadapa,4,Rural Roads | Micro-Irrigation | Solar Microgrids | Cold Storage,3.01,2.74,9.9,3
+V003,Kadapa,4,Drinking Water | Micro-Irrigation | Solar Microgrids | Cold Storage,3.0,2.84,5.6,3
+V003,Kadapa,5,Rural Roads | Drinking Water | Micro-Irrigation | Solar Microgrids | Cold Storage,2.96,2.65,11.7,4
+V004,Somwarpet,2,Rural Roads | Drinking Water,2.53,2.53,0.0,0
+V004,Somwarpet,2,Rural Roads | Micro-Irrigation,2.96,1.87,58.3,1
+V004,Somwarpet,2,Rural Roads | Solar Microgrids,2.33,2.33,0.0,0
+V004,Somwarpet,2,Rural Roads | Cold Storage,3.31,1.68,97.0,2
+V004,Somwarpet,2,Drinking Water | Micro-Irrigation,2.76,2.3,20.0,1
+V004,Somwarpet,2,Drinking Water | Solar Microgrids,2.13,1.62,31.5,2
+V004,Somwarpet,2,Drinking Water | Cold Storage,3.12,3.12,0.0,0
+V004,Somwarpet,2,Micro-Irrigation | Solar Microgrids,2.56,2.42,5.8,1
+V004,Somwarpet,2,Micro-Irrigation | Cold Storage,3.55,2.18,62.8,1
+V004,Somwarpet,2,Solar Microgrids | Cold Storage,2.92,2.92,0.0,0
+V004,Somwarpet,3,Rural Roads | Drinking Water | Micro-Irrigation,2.75,1.72,59.9,2
+V004,Somwarpet,3,Rural Roads | Drinking Water | Solar Microgrids,2.33,1.99,17.1,2
+V004,Somwarpet,3,Rural Roads | Drinking Water | Cold Storage,2.99,1.9,57.4,2
+V004,Somwarpet,3,Rural Roads | Micro-Irrigation | Solar Microgrids,2.61,1.8,45.0,2
+V004,Somwarpet,3,Rural Roads | Micro-Irrigation | Cold Storage,3.27,1.42,130.3,2
+V004,Somwarpet,3,Rural Roads | Solar Microgrids | Cold Storage,2.85,1.76,61.9,2
+V004,Somwarpet,3,Drinking Water | Micro-Irrigation | Solar Microgrids,2.48,1.86,33.3,2
+V004,Somwarpet,3,Drinking Water | Micro-Irrigation | Cold Storage,3.14,1.93,62.7,2
+V004,Somwarpet,3,Drinking Water | Solar Microgrids | Cold Storage,2.72,2.38,14.3,2
+V004,Somwarpet,3,Micro-Irrigation | Solar Microgrids | Cold Storage,3.01,2.01,49.8,2
+V004,Somwarpet,4,Rural Roads | Drinking Water | Micro-Irrigation | Solar Microgrids,2.54,1.53,66.0,3
+V004,Somwarpet,4,Rural Roads | Drinking Water | Micro-Irrigation | Cold Storage,3.04,1.42,114.1,3
+V004,Somwarpet,4,Rural Roads | Drinking Water | Solar Microgrids | Cold Storage,2.72,1.65,64.8,4
+V004,Somwarpet,4,Rural Roads | Micro-Irrigation | Solar Microgrids | Cold Storage,2.94,1.48,98.6,3
+V004,Somwarpet,4,Drinking Water | Micro-Irrigation | Solar Microgrids | Cold Storage,2.84,1.69,68.0,3
+V004,Somwarpet,5,Rural Roads | Drinking Water | Micro-Irrigation | Solar Microgrids | Cold Storage,2.82,1.33,112.0,4
+V005,Gubbi,2,Rural Roads | Drinking Water,2.71,2.71,0.0,0
+V005,Gubbi,2,Rural Roads | Micro-Irrigation,3.18,3.18,0.0,1
+V005,Gubbi,2,Rural Roads | Solar Microgrids,2.43,2.43,0.0,0
+V005,Gubbi,2,Rural Roads | Cold Storage,2.61,2.58,1.2,2
+V005,Gubbi,2,Drinking Water | Micro-Irrigation,3.35,3.35,0.0,1
+V005,Gubbi,2,Drinking Water | Solar Microgrids,2.6,2.6,0.0,2
+V005,Gubbi,2,Drinking Water | Cold Storage,2.78,2.78,0.0,0
+V005,Gubbi,2,Micro-Irrigation | Solar Microgrids,3.07,3.07,0.0,1
+V005,Gubbi,2,Micro-Irrigation | Cold Storage,3.25,3.25,0.0,1
+V005,Gubbi,2,Solar Microgrids | Cold Storage,2.5,2.5,0.0,0
+V005,Gubbi,3,Rural Roads | Drinking Water | Micro-Irrigation,3.08,3.08,0.0,2
+V005,Gubbi,3,Rural Roads | Drinking Water | Solar Microgrids,2.58,2.58,0.0,2
+V005,Gubbi,3,Rural Roads | Drinking Water | Cold Storage,2.7,2.68,0.7,2
+V005,Gubbi,3,Rural Roads | Micro-Irrigation | Solar Microgrids,2.89,2.89,0.0,2
+V005,Gubbi,3,Rural Roads | Micro-Irrigation | Cold Storage,3.01,2.99,0.7,2
+V005,Gubbi,3,Rural Roads | Solar Microgrids | Cold Storage,2.51,2.49,0.8,2
+V005,Gubbi,3,Drinking Water | Micro-Irrigation | Solar Microgrids,3.0,2.96,1.4,2
+V005,Gubbi,3,Drinking Water | Micro-Irrigation | Cold Storage,3.13,3.13,0.0,2
+V005,Gubbi,3,Drinking Water | Solar Microgrids | Cold Storage,2.63,2.63,0.0,2
+V005,Gubbi,3,Micro-Irrigation | Solar Microgrids | Cold Storage,2.94,2.94,0.0,2
+V005,Gubbi,4,Rural Roads | Drinking Water | Micro-Irrigation | Solar Microgrids,2.89,2.86,1.0,3
+V005,Gubbi,4,Rural Roads | Drinking Water | Micro-Irrigation | Cold Storage,2.98,2.96,0.7,3
+V005,Gubbi,4,Rural Roads | Drinking Water | Solar Microgrids | Cold Storage,2.6,2.59,0.4,4
+V005,Gubbi,4,Rural Roads | Micro-Irrigation | Solar Microgrids | Cold Storage,2.84,2.82,0.7,3
+V005,Gubbi,4,Drinking Water | Micro-Irrigation | Solar Microgrids | Cold Storage,2.92,2.89,1.0,3
+V005,Gubbi,5,Rural Roads | Drinking Water | Micro-Irrigation | Solar Microgrids | Cold Storage,2.85,2.81,1.4,4
+V006,Hunsur,2,Rural Roads | Drinking Water,2.99,2.99,0.0,0
+V006,Hunsur,2,Rural Roads | Micro-Irrigation,3.06,2.61,17.2,1
+V006,Hunsur,2,Rural Roads | Solar Microgrids,2.78,2.78,0.0,0
+V006,Hunsur,2,Rural Roads | Cold Storage,2.94,2.38,23.5,2
+V006,Hunsur,2,Drinking Water | Micro-Irrigation,3.06,2.72,12.5,1
+V006,Hunsur,2,Drinking Water | Solar Microgrids,2.78,2.34,18.8,2
+V006,Hunsur,2,Drinking Water | Cold Storage,2.94,2.94,0.0,0
+V006,Hunsur,2,Micro-Irrigation | Solar Microgrids,2.85,2.85,0.0,1
+V006,Hunsur,2,Micro-Irrigation | Cold Storage,3.01,2.55,18.0,1
+V006,Hunsur,2,Solar Microgrids | Cold Storage,2.73,2.73,0.0,0
+V006,Hunsur,3,Rural Roads | Drinking Water | Micro-Irrigation,3.04,2.51,21.1,2
+V006,Hunsur,3,Rural Roads | Drinking Water | Solar Microgrids,2.85,2.56,11.3,2
+V006,Hunsur,3,Rural Roads | Drinking Water | Cold Storage,2.96,2.58,14.7,2
+V006,Hunsur,3,Rural Roads | Micro-Irrigation | Solar Microgrids,2.9,2.6,11.5,2
+V006,Hunsur,3,Rural Roads | Micro-Irrigation | Cold Storage,3.0,1.98,51.5,2
+V006,Hunsur,3,Rural Roads | Solar Microgrids | Cold Storage,2.82,2.44,15.6,2
+V006,Hunsur,3,Drinking Water | Micro-Irrigation | Solar Microgrids,2.9,2.35,23.4,2
+V006,Hunsur,3,Drinking Water | Micro-Irrigation | Cold Storage,3.0,2.47,21.5,2
+V006,Hunsur,3,Drinking Water | Solar Microgrids | Cold Storage,2.81,2.52,11.5,2
+V006,Hunsur,3,Micro-Irrigation | Solar Microgrids | Cold Storage,2.86,2.55,12.2,2
+V006,Hunsur,4,Rural Roads | Drinking Water | Micro-Irrigation | Solar Microgrids,2.92,2.28,28.1,3
+V006,Hunsur,4,Rural Roads | Drinking Water | Micro-Irrigation | Cold Storage,3.0,2.06,45.6,3
+V006,Hunsur,4,Rural Roads | Drinking Water | Solar Microgrids | Cold Storage,2.86,2.36,21.2,4
+V006,Hunsur,4,Rural Roads | Micro-Irrigation | Solar Microgrids | Cold Storage,2.89,2.13,35.7,3
+V006,Hunsur,4,Drinking Water | Micro-Irrigation | Solar Microgrids | Cold Storage,2.89,2.25,28.4,3
+V006,Hunsur,5,Rural Roads | Drinking Water | Micro-Irrigation | Solar Microgrids | Cold Storage,2.91,1.97,47.7,4
+V007,Koppa,2,Rural Roads | Drinking Water,2.37,2.37,0.0,0
+V007,Koppa,2,Rural Roads | Micro-Irrigation,2.74,1.63,68.1,1
+V007,Koppa,2,Rural Roads | Solar Microgrids,2.15,2.15,0.0,0
+V007,Koppa,2,Rural Roads | Cold Storage,2.99,1.22,145.1,2
+V007,Koppa,2,Drinking Water | Micro-Irrigation,2.38,1.97,20.8,1
+V007,Koppa,2,Drinking Water | Solar Microgrids,1.78,1.34,32.8,2
+V007,Koppa,2,Drinking Water | Cold Storage,2.63,2.63,0.0,0
+V007,Koppa,2,Micro-Irrigation | Solar Microgrids,2.15,2.03,5.9,1
+V007,Koppa,2,Micro-Irrigation | Cold Storage,2.99,1.76,69.9,1
+V007,Koppa,2,Solar Microgrids | Cold Storage,2.4,2.4,0.0,0
+V007,Koppa,3,Rural Roads | Drinking Water | Micro-Irrigation,2.49,1.49,67.1,2
+V007,Koppa,3,Rural Roads | Drinking Water | Solar Microgrids,2.1,1.8,16.7,2
+V007,Koppa,3,Rural Roads | Drinking Water | Cold Storage,2.66,1.48,79.7,2
+V007,Koppa,3,Rural Roads | Micro-Irrigation | Solar Microgrids,2.34,1.53,52.9,2
+V007,Koppa,3,Rural Roads | Micro-Irrigation | Cold Storage,2.91,1.07,172.0,2
+V007,Koppa,3,Rural Roads | Solar Microgrids | Cold Storage,2.51,1.33,88.7,2
+V007,Koppa,3,Drinking Water | Micro-Irrigation | Solar Microgrids,2.1,1.56,34.6,2
+V007,Koppa,3,Drinking Water | Micro-Irrigation | Cold Storage,2.66,1.57,69.4,2
+V007,Koppa,3,Drinking Water | Solar Microgrids | Cold Storage,2.27,1.97,15.2,2
+V007,Koppa,3,Micro-Irrigation | Solar Microgrids | Cold Storage,2.51,1.61,55.9,2
+V007,Koppa,4,Rural Roads | Drinking Water | Micro-Irrigation | Solar Microgrids,2.26,1.3,73.8,3
+V007,Koppa,4,Rural Roads | Drinking Water | Micro-Irrigation | Cold Storage,2.68,1.1,143.6,3
+V007,Koppa,4,Rural Roads | Drinking Water | Solar Microgrids | Cold Storage,2.39,1.28,86.7,4
+V007,Koppa,4,Rural Roads | Micro-Irrigation | Solar Microgrids | Cold Storage,2.57,1.13,127.4,3
+V007,Koppa,4,Drinking Water | Micro-Irrigation | Solar Microgrids | Cold Storage,2.39,1.36,75.7,3
+V007,Koppa,5,Rural Roads | Drinking Water | Micro-Irrigation | Solar Microgrids | Cold Storage,2.46,1.03,138.8,4
+V008,Bannur,2,Rural Roads | Drinking Water,2.69,2.69,0.0,0
+V008,Bannur,2,Rural Roads | Micro-Irrigation,3.06,3.06,0.0,1
+V008,Bannur,2,Rural Roads | Solar Microgrids,2.04,2.04,0.0,0
+V008,Bannur,2,Rural Roads | Cold Storage,2.65,2.19,21.0,2
+V008,Bannur,2,Drinking Water | Micro-Irrigation,3.21,3.09,3.9,1
+V008,Bannur,2,Drinking Water | Solar Microgrids,2.2,2.2,0.0,2
+V008,Bannur,2,Drinking Water | Cold Storage,2.8,2.8,0.0,0
+V008,Bannur,2,Micro-Irrigation | Solar Microgrids,2.56,2.56,0.0,1
+V008,Bannur,2,Micro-Irrigation | Cold Storage,3.17,3.17,0.0,1
+V008,Bannur,2,Solar Microgrids | Cold Storage,2.15,2.15,0.0,0
+V008,Bannur,3,Rural Roads | Drinking Water | Micro-Irrigation,2.99,2.91,2.7,2
+V008,Bannur,3,Rural Roads | Drinking Water | Solar Microgrids,2.31,2.31,0.0,2
+V008,Bannur,3,Rural Roads | Drinking Water | Cold Storage,2.71,2.41,12.4,2
+V008,Bannur,3,Rural Roads | Micro-Irrigation | Solar Microgrids,2.55,2.55,0.0,2
+V008,Bannur,3,Rural Roads | Micro-Irrigation | Cold Storage,2.96,2.58,14.7,2
+V008,Bannur,3,Rural Roads | Solar Microgrids | Cold Storage,2.28,1.97,15.7,2
+V008,Bannur,3,Drinking Water | Micro-Irrigation | Solar Microgrids,2.66,2.49,6.8,2
+V008,Bannur,3,Drinking Water | Micro-Irrigation | Cold Storage,3.06,2.98,2.7,2
+V008,Bannur,3,Drinking Water | Solar Microgrids | Cold Storage,2.38,2.38,0.0,2
+V008,Bannur,3,Micro-Irrigation | Solar Microgrids | Cold Storage,2.63,2.63,0.0,2
+V008,Bannur,4,Rural Roads | Drinking Water | Micro-Irrigation | Solar Microgrids,2.63,2.5,5.2,3
+V008,Bannur,4,Rural Roads | Drinking Water | Micro-Irrigation | Cold Storage,2.93,2.59,13.1,3
+V008,Bannur,4,Rural Roads | Drinking Water | Solar Microgrids | Cold Storage,2.42,2.19,10.5,4
+V008,Bannur,4,Rural Roads | Micro-Irrigation | Solar Microgrids | Cold Storage,2.6,2.32,12.1,3
+V008,Bannur,4,Drinking Water | Micro-Irrigation | Solar Microgrids | Cold Storage,2.68,2.56,4.7,3
+V008,Bannur,5,Rural Roads | Drinking Water | Micro-Irrigation | Solar Microgrids | Cold Storage,2.65,2.33,13.7,4
+V009,Nagamangala,2,Rural Roads | Drinking Water,2.88,2.88,0.0,0
+V009,Nagamangala,2,Rural Roads | Micro-Irrigation,2.89,2.77,4.3,1
+V009,Nagamangala,2,Rural Roads | Solar Microgrids,2.47,2.47,0.0,0
+V009,Nagamangala,2,Rural Roads | Cold Storage,2.72,2.48,9.7,2
+V009,Nagamangala,2,Drinking Water | Micro-Irrigation,3.26,3.22,1.2,1
+V009,Nagamangala,2,Drinking Water | Solar Microgrids,2.84,2.84,0.0,2
+V009,Nagamangala,2,Drinking Water | Cold Storage,3.09,3.09,0.0,0
+V009,Nagamangala,2,Micro-Irrigation | Solar Microgrids,2.85,2.85,0.0,1
+V009,Nagamangala,2,Micro-Irrigation | Cold Storage,3.09,2.88,7.3,1
+V009,Nagamangala,2,Solar Microgrids | Cold Storage,2.68,2.68,0.0,0
+V009,Nagamangala,3,Rural Roads | Drinking Water | Micro-Irrigation,3.01,2.91,3.4,2
+V009,Nagamangala,3,Rural Roads | Drinking Water | Solar Microgrids,2.73,2.73,0.0,2
+V009,Nagamangala,3,Rural Roads | Drinking Water | Cold Storage,2.9,2.74,5.8,2
+V009,Nagamangala,3,Rural Roads | Micro-Irrigation | Solar Microgrids,2.74,2.66,3.0,2
+V009,Nagamangala,3,Rural Roads | Micro-Irrigation | Cold Storage,2.9,2.31,25.5,2
+V009,Nagamangala,3,Rural Roads | Solar Microgrids | Cold Storage,2.62,2.47,6.1,2
+V009,Nagamangala,3,Drinking Water | Micro-Irrigation | Solar Microgrids,2.98,2.84,4.9,2
+V009,Nagamangala,3,Drinking Water | Micro-Irrigation | Cold Storage,3.15,2.98,5.7,2
+V009,Nagamangala,3,Drinking Water | Solar Microgrids | Cold Storage,2.87,2.87,0.0,2
+V009,Nagamangala,3,Micro-Irrigation | Solar Microgrids | Cold Storage,2.87,2.73,5.1,2
+V009,Nagamangala,4,Rural Roads | Drinking Water | Micro-Irrigation | Solar Microgrids,2.87,2.7,6.3,3
+V009,Nagamangala,4,Rural Roads | Drinking Water | Micro-Irrigation | Cold Storage,2.99,2.52,18.7,3
+V009,Nagamangala,4,Rural Roads | Drinking Water | Solar Microgrids | Cold Storage,2.78,2.66,4.5,4
+V009,Nagamangala,4,Rural Roads | Micro-Irrigation | Solar Microgrids | Cold Storage,2.78,2.34,18.8,3
+V009,Nagamangala,4,Drinking Water | Micro-Irrigation | Solar Microgrids | Cold Storage,2.97,2.75,8.0,3
+V009,Nagamangala,5,Rural Roads | Drinking Water | Micro-Irrigation | Solar Microgrids | Cold Storage,2.88,2.43,18.5,4
+V010,Tiptur,2,Rural Roads | Drinking Water,2.8,2.8,0.0,0
+V010,Tiptur,2,Rural Roads | Micro-Irrigation,3.09,3.09,0.0,1
+V010,Tiptur,2,Rural Roads | Solar Microgrids,2.77,2.77,0.0,0
+V010,Tiptur,2,Rural Roads | Cold Storage,2.79,2.79,0.0,2
+V010,Tiptur,2,Drinking Water | Micro-Irrigation,3.2,3.2,0.0,1
+V010,Tiptur,2,Drinking Water | Solar Microgrids,2.87,2.87,0.0,2
+V010,Tiptur,2,Drinking Water | Cold Storage,2.9,2.9,0.0,0
+V010,Tiptur,2,Micro-Irrigation | Solar Microgrids,3.16,3.16,0.0,1
+V010,Tiptur,2,Micro-Irrigation | Cold Storage,3.19,3.19,0.0,1
+V010,Tiptur,2,Solar Microgrids | Cold Storage,2.86,2.86,0.0,0
+V010,Tiptur,3,Rural Roads | Drinking Water | Micro-Irrigation,3.03,3.03,0.0,2
+V010,Tiptur,3,Rural Roads | Drinking Water | Solar Microgrids,2.81,2.81,0.0,2
+V010,Tiptur,3,Rural Roads | Drinking Water | Cold Storage,2.83,2.83,0.0,2
+V010,Tiptur,3,Rural Roads | Micro-Irrigation | Solar Microgrids,3.01,3.01,0.0,2
+V010,Tiptur,3,Rural Roads | Micro-Irrigation | Cold Storage,3.02,3.02,0.0,2
+V010,Tiptur,3,Rural Roads | Solar Microgrids | Cold Storage,2.81,2.81,0.0,2
+V010,Tiptur,3,Drinking Water | Micro-Irrigation | Solar Microgrids,3.08,3.08,0.0,2
+V010,Tiptur,3,Drinking Water | Micro-Irrigation | Cold Storage,3.09,3.09,0.0,2
+V010,Tiptur,3,Drinking Water | Solar Microgrids | Cold Storage,2.88,2.88,0.0,2
+V010,Tiptur,3,Micro-Irrigation | Solar Microgrids | Cold Storage,3.07,3.07,0.0,2
+V010,Tiptur,4,Rural Roads | Drinking Water | Micro-Irrigation | Solar Microgrids,2.98,2.98,0.0,3
+V010,Tiptur,4,Rural Roads | Drinking Water | Micro-Irrigation | Cold Storage,2.99,2.99,0.0,3
+V010,Tiptur,4,Rural Roads | Drinking Water | Solar Microgrids | Cold Storage,2.83,2.83,0.0,4
+V010,Tiptur,4,Rural Roads | Micro-Irrigation | Solar Microgrids | Cold Storage,2.98,2.98,0.0,3
+V010,Tiptur,4,Drinking Water | Micro-Irrigation | Solar Microgrids | Cold Storage,3.03,3.03,0.0,3
+V010,Tiptur,5,Rural Roads | Drinking Water | Micro-Irrigation | Solar Microgrids | Cold Storage,2.96,2.96,0.0,4
+V011,Bhatkal,2,Rural Roads | Drinking Water,2.92,2.92,0.0,0
+V011,Bhatkal,2,Rural Roads | Micro-Irrigation,3.09,2.32,33.2,1
+V011,Bhatkal,2,Rural Roads | Solar Microgrids,2.6,2.6,0.0,0
+V011,Bhatkal,2,Rural Roads | Cold Storage,2.69,1.72,56.4,2
+V011,Bhatkal,2,Drinking Water | Micro-Irrigation,3.03,2.84,6.7,1
+V011,Bhatkal,2,Drinking Water | Solar Microgrids,2.53,2.47,2.4,2
+V011,Bhatkal,2,Drinking Water | Cold Storage,2.63,2.63,0.0,0
+V011,Bhatkal,2,Micro-Irrigation | Solar Microgrids,2.71,2.71,0.0,1
+V011,Bhatkal,2,Micro-Irrigation | Cold Storage,2.8,2.11,32.7,1
+V011,Bhatkal,2,Solar Microgrids | Cold Storage,2.3,2.3,0.0,0
+V011,Bhatkal,3,Rural Roads | Drinking Water | Micro-Irrigation,3.01,2.37,27.0,2
+V011,Bhatkal,3,Rural Roads | Drinking Water | Solar Microgrids,2.68,2.64,1.5,2
+V011,Bhatkal,3,Rural Roads | Drinking Water | Cold Storage,2.74,2.1,30.5,2
+V011,Bhatkal,3,Rural Roads | Micro-Irrigation | Solar Microgrids,2.8,2.28,22.8,2
+V011,Bhatkal,3,Rural Roads | Micro-Irrigation | Cold Storage,2.86,1.5,90.7,2
+V011,Bhatkal,3,Rural Roads | Solar Microgrids | Cold Storage,2.53,1.88,34.6,2
+V011,Bhatkal,3,Drinking Water | Micro-Irrigation | Solar Microgrids,2.76,2.47,11.7,2
+V011,Bhatkal,3,Drinking Water | Micro-Irrigation | Cold Storage,2.82,2.23,26.5,2
+V011,Bhatkal,3,Drinking Water | Solar Microgrids | Cold Storage,2.49,2.45,1.6,2
+V011,Bhatkal,3,Micro-Irrigation | Solar Microgrids | Cold Storage,2.6,2.14,21.5,2
+V011,Bhatkal,4,Rural Roads | Drinking Water | Micro-Irrigation | Solar Microgrids,2.81,2.21,27.1,3
+V011,Bhatkal,4,Rural Roads | Drinking Water | Micro-Irrigation | Cold Storage,2.86,1.74,64.4,3
+V011,Bhatkal,4,Rural Roads | Drinking Water | Solar Microgrids | Cold Storage,2.61,2.1,24.3,4
+V011,Bhatkal,4,Rural Roads | Micro-Irrigation | Solar Microgrids | Cold Storage,2.7,1.67,61.7,3
+V011,Bhatkal,4,Drinking Water | Micro-Irrigation | Solar Microgrids | Cold Storage,2.67,2.11,26.5,3
+V011,Bhatkal,5,Rural Roads | Drinking Water | Micro-Irrigation | Solar Microgrids | Cold Storage,2.73,1.74,56.9,4
+V012,Kumta,2,Rural Roads | Drinking Water,2.74,2.74,0.0,0
+V012,Kumta,2,Rural Roads | Micro-Irrigation,2.94,2.03,44.8,1
+V012,Kumta,2,Rural Roads | Solar Microgrids,2.19,2.19,0.0,0
+V012,Kumta,2,Rural Roads | Cold Storage,3.22,1.91,68.6,2
+V012,Kumta,2,Drinking Water | Micro-Irrigation,3.05,2.68,13.8,1
+V012,Kumta,2,Drinking Water | Solar Microgrids,2.3,1.98,16.2,2
+V012,Kumta,2,Drinking Water | Cold Storage,3.33,3.33,0.0,0
+V012,Kumta,2,Micro-Irrigation | Solar Microgrids,2.51,2.51,0.0,1
+V012,Kumta,2,Micro-Irrigation | Cold Storage,3.53,2.35,50.2,1
+V012,Kumta,2,Solar Microgrids | Cold Storage,2.78,2.78,0.0,0
+V012,Kumta,3,Rural Roads | Drinking Water | Micro-Irrigation,2.91,2.05,42.0,2
+V012,Kumta,3,Rural Roads | Drinking Water | Solar Microgrids,2.41,2.19,10.0,2
+V012,Kumta,3,Rural Roads | Drinking Water | Cold Storage,3.09,2.22,39.2,2
+V012,Kumta,3,Rural Roads | Micro-Irrigation | Solar Microgrids,2.55,1.94,31.4,2
+V012,Kumta,3,Rural Roads | Micro-Irrigation | Cold Storage,3.23,1.58,104.4,2
+V012,Kumta,3,Rural Roads | Solar Microgrids | Cold Storage,2.73,1.86,46.8,2
+V012,Kumta,3,Drinking Water | Micro-Irrigation | Solar Microgrids,2.62,2.14,22.4,2
+V012,Kumta,3,Drinking Water | Micro-Irrigation | Cold Storage,3.3,2.26,46.0,2
+V012,Kumta,3,Drinking Water | Solar Microgrids | Cold Storage,2.8,2.59,8.1,2
+V012,Kumta,3,Micro-Irrigation | Solar Microgrids | Cold Storage,2.94,2.15,36.7,2
+V012,Kumta,4,Rural Roads | Drinking Water | Micro-Irrigation | Solar Microgrids,2.62,1.8,45.6,3
+V012,Kumta,4,Rural Roads | Drinking Water | Micro-Irrigation | Cold Storage,3.14,1.71,83.6,3
+V012,Kumta,4,Rural Roads | Drinking Water | Solar Microgrids | Cold Storage,2.76,1.94,42.3,4
+V012,Kumta,4,Rural Roads | Micro-Irrigation | Solar Microgrids | Cold Storage,2.86,1.63,75.5,3
+V012,Kumta,4,Drinking Water | Micro-Irrigation | Solar Microgrids | Cold Storage,2.92,1.96,49.0,3
+V012,Kumta,5,Rural Roads | Drinking Water | Micro-Irrigation | Solar Microgrids | Cold Storage,2.86,1.58,81.0,4
+V013,Afzalpur,2,Rural Roads | Drinking Water,3.1,3.1,0.0,0
+V013,Afzalpur,2,Rural Roads | Micro-Irrigation,3.25,3.25,0.0,1
+V013,Afzalpur,2,Rural Roads | Solar Microgrids,2.75,2.75,0.0,0
+V013,Afzalpur,2,Rural Roads | Cold Storage,2.78,2.78,0.0,2
+V013,Afzalpur,2,Drinking Water | Micro-Irrigation,3.43,3.43,0.0,1
+V013,Afzalpur,2,Drinking Water | Solar Microgrids,2.93,2.93,0.0,2
+V013,Afzalpur,2,Drinking Water | Cold Storage,2.96,2.96,0.0,0
+V013,Afzalpur,2,Micro-Irrigation | Solar Microgrids,3.08,3.08,0.0,1
+V013,Afzalpur,2,Micro-Irrigation | Cold Storage,3.11,3.11,0.0,1
+V013,Afzalpur,2,Solar Microgrids | Cold Storage,2.61,2.61,0.0,0
+V013,Afzalpur,3,Rural Roads | Drinking Water | Micro-Irrigation,3.26,3.26,0.0,2
+V013,Afzalpur,3,Rural Roads | Drinking Water | Solar Microgrids,2.92,2.92,0.0,2
+V013,Afzalpur,3,Rural Roads | Drinking Water | Cold Storage,2.94,2.94,0.0,2
+V013,Afzalpur,3,Rural Roads | Micro-Irrigation | Solar Microgrids,3.02,3.02,0.0,2
+V013,Afzalpur,3,Rural Roads | Micro-Irrigation | Cold Storage,3.04,3.04,0.0,2
+V013,Afzalpur,3,Rural Roads | Solar Microgrids | Cold Storage,2.71,2.71,0.0,2
+V013,Afzalpur,3,Drinking Water | Micro-Irrigation | Solar Microgrids,3.15,3.14,0.3,2
+V013,Afzalpur,3,Drinking Water | Micro-Irrigation | Cold Storage,3.17,3.17,0.0,2
+V013,Afzalpur,3,Drinking Water | Solar Microgrids | Cold Storage,2.83,2.83,0.0,2
+V013,Afzalpur,3,Micro-Irrigation | Solar Microgrids | Cold Storage,2.93,2.93,0.0,2
+V013,Afzalpur,4,Rural Roads | Drinking Water | Micro-Irrigation | Solar Microgrids,3.09,3.08,0.3,3
+V013,Afzalpur,4,Rural Roads | Drinking Water | Micro-Irrigation | Cold Storage,3.1,3.1,0.0,3
+V013,Afzalpur,4,Rural Roads | Drinking Water | Solar Microgrids | Cold Storage,2.85,2.85,0.0,4
+V013,Afzalpur,4,Rural Roads | Micro-Irrigation | Solar Microgrids | Cold Storage,2.93,2.93,0.0,3
+V013,Afzalpur,4,Drinking Water | Micro-Irrigation | Solar Microgrids | Cold Storage,3.02,3.01,0.3,3
+V013,Afzalpur,5,Rural Roads | Drinking Water | Micro-Irrigation | Solar Microgrids | Cold Storage,3.0,2.99,0.3,4
+V014,Chincholi,2,Rural Roads | Drinking Water,2.91,2.91,0.0,0
+V014,Chincholi,2,Rural Roads | Micro-Irrigation,3.11,3.11,0.0,1
+V014,Chincholi,2,Rural Roads | Solar Microgrids,2.97,2.97,0.0,0
+V014,Chincholi,2,Rural Roads | Cold Storage,2.83,2.83,0.0,2
+V014,Chincholi,2,Drinking Water | Micro-Irrigation,3.16,3.1,1.9,1
+V014,Chincholi,2,Drinking Water | Solar Microgrids,3.02,3.02,0.0,2
+V014,Chincholi,2,Drinking Water | Cold Storage,2.88,2.88,0.0,0
+V014,Chincholi,2,Micro-Irrigation | Solar Microgrids,3.21,3.21,0.0,1
+V014,Chincholi,2,Micro-Irrigation | Cold Storage,3.08,3.08,0.0,1
+V014,Chincholi,2,Solar Microgrids | Cold Storage,2.93,2.93,0.0,0
+V014,Chincholi,3,Rural Roads | Drinking Water | Micro-Irrigation,3.06,3.02,1.3,2
+V014,Chincholi,3,Rural Roads | Drinking Water | Solar Microgrids,2.97,2.97,0.0,2
+V014,Chincholi,3,Rural Roads | Drinking Water | Cold Storage,2.88,2.88,0.0,2
+V014,Chincholi,3,Rural Roads | Micro-Irrigation | Solar Microgrids,3.1,3.1,0.0,2
+V014,Chincholi,3,Rural Roads | Micro-Irrigation | Cold Storage,3.01,3.01,0.0,2
+V014,Chincholi,3,Rural Roads | Solar Microgrids | Cold Storage,2.91,2.91,0.0,2
+V014,Chincholi,3,Drinking Water | Micro-Irrigation | Solar Microgrids,3.13,2.93,6.8,2
+V014,Chincholi,3,Drinking Water | Micro-Irrigation | Cold Storage,3.04,3.0,1.3,2
+V014,Chincholi,3,Drinking Water | Solar Microgrids | Cold Storage,2.94,2.94,0.0,2
+V014,Chincholi,3,Micro-Irrigation | Solar Microgrids | Cold Storage,3.08,3.08,0.0,2
+V014,Chincholi,4,Rural Roads | Drinking Water | Micro-Irrigation | Solar Microgrids,3.06,2.92,4.8,3
+V014,Chincholi,4,Rural Roads | Drinking Water | Micro-Irrigation | Cold Storage,3.0,2.97,1.0,3
+V014,Chincholi,4,Rural Roads | Drinking Water | Solar Microgrids | Cold Storage,2.92,2.92,0.0,4
+V014,Chincholi,4,Rural Roads | Micro-Irrigation | Solar Microgrids | Cold Storage,3.02,3.02,0.0,3
+V014,Chincholi,4,Drinking Water | Micro-Irrigation | Solar Microgrids | Cold Storage,3.05,2.9,5.2,3
+V014,Chincholi,5,Rural Roads | Drinking Water | Micro-Irrigation | Solar Microgrids | Cold Storage,3.01,2.89,4.2,4
+V015,Haveri,2,Rural Roads | Drinking Water,2.82,2.82,0.0,0
+V015,Haveri,2,Rural Roads | Micro-Irrigation,3.11,3.11,0.0,1
+V015,Haveri,2,Rural Roads | Solar Microgrids,2.62,2.62,0.0,0
+V015,Haveri,2,Rural Roads | Cold Storage,2.73,2.41,13.3,2
+V015,Haveri,2,Drinking Water | Micro-Irrigation,3.25,2.93,10.9,1
+V015,Haveri,2,Drinking Water | Solar Microgrids,2.75,2.48,10.9,2
+V015,Haveri,2,Drinking Water | Cold Storage,2.86,2.86,0.0,0
+V015,Haveri,2,Micro-Irrigation | Solar Microgrids,3.05,3.05,0.0,1
+V015,Haveri,2,Micro-Irrigation | Cold Storage,3.15,3.15,0.0,1
+V015,Haveri,2,Solar Microgrids | Cold Storage,2.66,2.66,0.0,0
+V015,Haveri,3,Rural Roads | Drinking Water | Micro-Irrigation,3.06,2.85,7.4,2
+V015,Haveri,3,Rural Roads | Drinking Water | Solar Microgrids,2.73,2.55,7.1,2
+V015,Haveri,3,Rural Roads | Drinking Water | Cold Storage,2.8,2.59,8.1,2
+V015,Haveri,3,Rural Roads | Micro-Irrigation | Solar Microgrids,2.93,2.93,0.0,2
+V015,Haveri,3,Rural Roads | Micro-Irrigation | Cold Storage,3.0,2.6,15.4,2
+V015,Haveri,3,Rural Roads | Solar Microgrids | Cold Storage,2.67,2.46,8.5,2
+V015,Haveri,3,Drinking Water | Micro-Irrigation | Solar Microgrids,3.02,2.54,18.9,2
+V015,Haveri,3,Drinking Water | Micro-Irrigation | Cold Storage,3.09,2.87,7.7,2
+V015,Haveri,3,Drinking Water | Solar Microgrids | Cold Storage,2.76,2.57,7.4,2
+V015,Haveri,3,Micro-Irrigation | Solar Microgrids | Cold Storage,2.95,2.95,0.0,2
+V015,Haveri,4,Rural Roads | Drinking Water | Micro-Irrigation | Solar Microgrids,2.93,2.58,13.6,3
+V015,Haveri,4,Rural Roads | Drinking Water | Micro-Irrigation | Cold Storage,2.99,2.53,18.2,3
+V015,Haveri,4,Rural Roads | Drinking Water | Solar Microgrids | Cold Storage,2.74,2.44,12.3,4
+V015,Haveri,4,Rural Roads | Micro-Irrigation | Solar Microgrids | Cold Storage,2.89,2.59,11.6,3
+V015,Haveri,4,Drinking Water | Micro-Irrigation | Solar Microgrids | Cold Storage,2.95,2.6,13.5,3
+V015,Haveri,5,Rural Roads | Drinking Water | Micro-Irrigation | Solar Microgrids | Cold Storage,2.9,2.38,21.8,4
+V016,Ranebennur,2,Rural Roads | Drinking Water,2.88,2.88,0.0,0
+V016,Ranebennur,2,Rural Roads | Micro-Irrigation,3.16,3.16,0.0,1
+V016,Ranebennur,2,Rural Roads | Solar Microgrids,2.67,2.67,0.0,0
+V016,Ranebennur,2,Rural Roads | Cold Storage,2.83,2.83,0.0,2
+V016,Ranebennur,2,Drinking Water | Micro-Irrigation,3.08,3.08,0.0,1
+V016,Ranebennur,2,Drinking Water | Solar Microgrids,2.59,2.59,0.0,2
+V016,Ranebennur,2,Drinking Water | Cold Storage,2.75,2.75,0.0,0
+V016,Ranebennur,2,Micro-Irrigation | Solar Microgrids,2.87,2.87,0.0,1
+V016,Ranebennur,2,Micro-Irrigation | Cold Storage,3.03,3.03,0.0,1
+V016,Ranebennur,2,Solar Microgrids | Cold Storage,2.54,2.54,0.0,0
+V016,Ranebennur,3,Rural Roads | Drinking Water | Micro-Irrigation,3.04,3.04,0.0,2
+V016,Ranebennur,3,Rural Roads | Drinking Water | Solar Microgrids,2.72,2.72,0.0,2
+V016,Ranebennur,3,Rural Roads | Drinking Water | Cold Storage,2.82,2.82,0.0,2
+V016,Ranebennur,3,Rural Roads | Micro-Irrigation | Solar Microgrids,2.9,2.9,0.0,2
+V016,Ranebennur,3,Rural Roads | Micro-Irrigation | Cold Storage,3.01,3.01,0.0,2
+V016,Ranebennur,3,Rural Roads | Solar Microgrids | Cold Storage,2.68,2.68,0.0,2
+V016,Ranebennur,3,Drinking Water | Micro-Irrigation | Solar Microgrids,2.85,2.8,1.8,2
+V016,Ranebennur,3,Drinking Water | Micro-Irrigation | Cold Storage,2.95,2.95,0.0,2
+V016,Ranebennur,3,Drinking Water | Solar Microgrids | Cold Storage,2.63,2.63,0.0,2
+V016,Ranebennur,3,Micro-Irrigation | Solar Microgrids | Cold Storage,2.81,2.81,0.0,2
+V016,Ranebennur,4,Rural Roads | Drinking Water | Micro-Irrigation | Solar Microgrids,2.88,2.84,1.4,3
+V016,Ranebennur,4,Rural Roads | Drinking Water | Micro-Irrigation | Cold Storage,2.96,2.96,0.0,3
+V016,Ranebennur,4,Rural Roads | Drinking Water | Solar Microgrids | Cold Storage,2.71,2.71,0.0,4
+V016,Ranebennur,4,Rural Roads | Micro-Irrigation | Solar Microgrids | Cold Storage,2.85,2.85,0.0,3
+V016,Ranebennur,4,Drinking Water | Micro-Irrigation | Solar Microgrids | Cold Storage,2.81,2.77,1.4,3
+V016,Ranebennur,5,Rural Roads | Drinking Water | Micro-Irrigation | Solar Microgrids | Cold Storage,2.84,2.81,1.1,4
+V017,Sagar,2,Rural Roads | Drinking Water,2.77,2.77,0.0,0
+V017,Sagar,2,Rural Roads | Micro-Irrigation,2.88,2.26,27.4,1
+V017,Sagar,2,Rural Roads | Solar Microgrids,2.33,2.33,0.0,0
+V017,Sagar,2,Rural Roads | Cold Storage,3.11,2.35,32.3,2
+V017,Sagar,2,Drinking Water | Micro-Irrigation,3.08,2.75,12.0,1
+V017,Sagar,2,Drinking Water | Solar Microgrids,2.52,2.23,13.0,2
+V017,Sagar,2,Drinking Water | Cold Storage,3.31,3.31,0.0,0
+V017,Sagar,2,Micro-Irrigation | Solar Microgrids,2.64,2.64,0.0,1
+V017,Sagar,2,Micro-Irrigation | Cold Storage,3.42,2.58,32.6,1
+V017,Sagar,2,Solar Microgrids | Cold Storage,2.87,2.87,0.0,0
+V017,Sagar,3,Rural Roads | Drinking Water | Micro-Irrigation,2.91,2.28,27.6,2
+V017,Sagar,3,Rural Roads | Drinking Water | Solar Microgrids,2.54,2.34,8.5,2
+V017,Sagar,3,Rural Roads | Drinking Water | Cold Storage,3.06,2.55,20.0,2
+V017,Sagar,3,Rural Roads | Micro-Irrigation | Solar Microgrids,2.62,2.2,19.1,2
+V017,Sagar,3,Rural Roads | Micro-Irrigation | Cold Storage,3.14,1.91,64.4,2
+V017,Sagar,3,Rural Roads | Solar Microgrids | Cold Storage,2.77,2.26,22.6,2
+V017,Sagar,3,Drinking Water | Micro-Irrigation | Solar Microgrids,2.75,2.29,20.1,2
+V017,Sagar,3,Drinking Water | Micro-Irrigation | Cold Storage,3.27,2.49,31.3,2
+V017,Sagar,3,Drinking Water | Solar Microgrids | Cold Storage,2.9,2.7,7.4,2
+V017,Sagar,3,Micro-Irrigation | Solar Microgrids | Cold Storage,2.97,2.41,23.2,2
+V017,Sagar,4,Rural Roads | Drinking Water | Micro-Irrigation | Solar Microgrids,2.7,2.05,31.7,3
+V017,Sagar,4,Rural Roads | Drinking Water | Micro-Irrigation | Cold Storage,3.1,2.01,54.2,3
+V017,Sagar,4,Rural Roads | Drinking Water | Solar Microgrids | Cold Storage,2.82,2.29,23.1,4
+V017,Sagar,4,Rural Roads | Micro-Irrigation | Solar Microgrids | Cold Storage,2.87,1.95,47.2,3
+V017,Sagar,4,Drinking Water | Micro-Irrigation | Solar Microgrids | Cold Storage,2.97,2.21,34.4,3
+V017,Sagar,5,Rural Roads | Drinking Water | Micro-Irrigation | Solar Microgrids | Cold Storage,2.89,1.88,53.7,4
+V018,Bhadravathi,2,Rural Roads | Drinking Water,2.75,2.75,0.0,0
+V018,Bhadravathi,2,Rural Roads | Micro-Irrigation,3.09,3.09,0.0,1
+V018,Bhadravathi,2,Rural Roads | Solar Microgrids,2.76,2.76,0.0,0
+V018,Bhadravathi,2,Rural Roads | Cold Storage,2.63,2.63,0.0,2
+V018,Bhadravathi,2,Drinking Water | Micro-Irrigation,3.23,3.23,0.0,1
+V018,Bhadravathi,2,Drinking Water | Solar Microgrids,2.9,2.9,0.0,2
+V018,Bhadravathi,2,Drinking Water | Cold Storage,2.77,2.77,0.0,0
+V018,Bhadravathi,2,Micro-Irrigation | Solar Microgrids,3.24,3.24,0.0,1
+V018,Bhadravathi,2,Micro-Irrigation | Cold Storage,3.11,3.11,0.0,1
+V018,Bhadravathi,2,Solar Microgrids | Cold Storage,2.78,2.78,0.0,0
+V018,Bhadravathi,3,Rural Roads | Drinking Water | Micro-Irrigation,3.02,3.02,0.0,2
+V018,Bhadravathi,3,Rural Roads | Drinking Water | Solar Microgrids,2.81,2.81,0.0,2
+V018,Bhadravathi,3,Rural Roads | Drinking Water | Cold Storage,2.72,2.72,0.0,2
+V018,Bhadravathi,3,Rural Roads | Micro-Irrigation | Solar Microgrids,3.03,3.03,0.0,2
+V018,Bhadravathi,3,Rural Roads | Micro-Irrigation | Cold Storage,2.94,2.94,0.0,2
+V018,Bhadravathi,3,Rural Roads | Solar Microgrids | Cold Storage,2.73,2.73,0.0,2
+V018,Bhadravathi,3,Drinking Water | Micro-Irrigation | Solar Microgrids,3.12,3.12,0.0,2
+V018,Bhadravathi,3,Drinking Water | Micro-Irrigation | Cold Storage,3.03,3.03,0.0,2
+V018,Bhadravathi,3,Drinking Water | Solar Microgrids | Cold Storage,2.82,2.82,0.0,2
+V018,Bhadravathi,3,Micro-Irrigation | Solar Microgrids | Cold Storage,3.04,3.04,0.0,2
+V018,Bhadravathi,4,Rural Roads | Drinking Water | Micro-Irrigation | Solar Microgrids,2.99,2.99,0.0,3
+V018,Bhadravathi,4,Rural Roads | Drinking Water | Micro-Irrigation | Cold Storage,2.93,2.93,0.0,3
+V018,Bhadravathi,4,Rural Roads | Drinking Water | Solar Microgrids | Cold Storage,2.77,2.77,0.0,4
+V018,Bhadravathi,4,Rural Roads | Micro-Irrigation | Solar Microgrids | Cold Storage,2.94,2.94,0.0,3
+V018,Bhadravathi,4,Drinking Water | Micro-Irrigation | Solar Microgrids | Cold Storage,3.0,3.0,0.0,3
+V018,Bhadravathi,5,Rural Roads | Drinking Water | Micro-Irrigation | Solar Microgrids | Cold Storage,2.93,2.93,0.0,4
+V019,Athani,2,Rural Roads | Drinking Water,2.72,2.72,0.0,0
+V019,Athani,2,Rural Roads | Micro-Irrigation,3.23,3.23,0.0,1
+V019,Athani,2,Rural Roads | Solar Microgrids,2.54,2.54,0.0,0
+V019,Athani,2,Rural Roads | Cold Storage,2.53,2.53,0.0,2
+V019,Athani,2,Drinking Water | Micro-Irrigation,3.43,3.43,0.0,1
+V019,Athani,2,Drinking Water | Solar Microgrids,2.73,2.73,0.0,2
+V019,Athani,2,Drinking Water | Cold Storage,2.72,2.72,0.0,0
+V019,Athani,2,Micro-Irrigation | Solar Microgrids,3.25,3.25,0.0,1
+V019,Athani,2,Micro-Irrigation | Cold Storage,3.24,3.24,0.0,1
+V019,Athani,2,Solar Microgrids | Cold Storage,2.54,2.54,0.0,0
+V019,Athani,3,Rural Roads | Drinking Water | Micro-Irrigation,3.12,3.12,0.0,2
+V019,Athani,3,Rural Roads | Drinking Water | Solar Microgrids,2.66,2.66,0.0,2
+V019,Athani,3,Rural Roads | Drinking Water | Cold Storage,2.65,2.65,0.0,2
+V019,Athani,3,Rural Roads | Micro-Irrigation | Solar Microgrids,3.01,3.01,0.0,2
+V019,Athani,3,Rural Roads | Micro-Irrigation | Cold Storage,3.0,3.0,0.0,2
+V019,Athani,3,Rural Roads | Solar Microgrids | Cold Storage,2.54,2.54,0.0,2
+V019,Athani,3,Drinking Water | Micro-Irrigation | Solar Microgrids,3.14,3.14,0.0,2
+V019,Athani,3,Drinking Water | Micro-Irrigation | Cold Storage,3.13,3.13,0.0,2
+V019,Athani,3,Drinking Water | Solar Microgrids | Cold Storage,2.67,2.67,0.0,2
+V019,Athani,3,Micro-Irrigation | Solar Microgrids | Cold Storage,3.01,3.01,0.0,2
+V019,Athani,4,Rural Roads | Drinking Water | Micro-Irrigation | Solar Microgrids,2.98,2.98,0.0,3
+V019,Athani,4,Rural Roads | Drinking Water | Micro-Irrigation | Cold Storage,2.98,2.98,0.0,3
+V019,Athani,4,Rural Roads | Drinking Water | Solar Microgrids | Cold Storage,2.63,2.63,0.0,4
+V019,Athani,4,Rural Roads | Micro-Irrigation | Solar Microgrids | Cold Storage,2.89,2.89,0.0,3
+V019,Athani,4,Drinking Water | Micro-Irrigation | Solar Microgrids | Cold Storage,2.99,2.99,0.0,3
+V019,Athani,5,Rural Roads | Drinking Water | Micro-Irrigation | Solar Microgrids | Cold Storage,2.89,2.89,0.0,4
+V020,Gokak,2,Rural Roads | Drinking Water,2.89,2.89,0.0,0
+V020,Gokak,2,Rural Roads | Micro-Irrigation,3.02,3.02,0.0,1
+V020,Gokak,2,Rural Roads | Solar Microgrids,2.55,2.55,0.0,0
+V020,Gokak,2,Rural Roads | Cold Storage,2.56,2.56,0.0,2
+V020,Gokak,2,Drinking Water | Micro-Irrigation,3.41,3.41,0.0,1
+V020,Gokak,2,Drinking Water | Solar Microgrids,2.94,2.94,0.0,2
+V020,Gokak,2,Drinking Water | Cold Storage,2.95,2.95,0.0,0
+V020,Gokak,2,Micro-Irrigation | Solar Microgrids,3.06,3.06,0.0,1
+V020,Gokak,2,Micro-Irrigation | Cold Storage,3.07,3.07,0.0,1
+V020,Gokak,2,Solar Microgrids | Cold Storage,2.6,2.6,0.0,0
+V020,Gokak,3,Rural Roads | Drinking Water | Micro-Irrigation,3.11,3.11,0.0,2
+V020,Gokak,3,Rural Roads | Drinking Water | Solar Microgrids,2.79,2.79,0.0,2
+V020,Gokak,3,Rural Roads | Drinking Water | Cold Storage,2.8,2.8,0.0,2
+V020,Gokak,3,Rural Roads | Micro-Irrigation | Solar Microgrids,2.88,2.88,0.0,2
+V020,Gokak,3,Rural Roads | Micro-Irrigation | Cold Storage,2.88,2.88,0.0,2
+V020,Gokak,3,Rural Roads | Solar Microgrids | Cold Storage,2.57,2.57,0.0,2
+V020,Gokak,3,Drinking Water | Micro-Irrigation | Solar Microgrids,3.14,3.07,2.3,2
+V020,Gokak,3,Drinking Water | Micro-Irrigation | Cold Storage,3.14,3.14,0.0,2
+V020,Gokak,3,Drinking Water | Solar Microgrids | Cold Storage,2.83,2.83,0.0,2
+V020,Gokak,3,Micro-Irrigation | Solar Microgrids | Cold Storage,2.91,2.91,0.0,2
+V020,Gokak,4,Rural Roads | Drinking Water | Micro-Irrigation | Solar Microgrids,2.98,2.93,1.7,3
+V020,Gokak,4,Rural Roads | Drinking Water | Micro-Irrigation | Cold Storage,2.98,2.98,0.0,3
+V020,Gokak,4,Rural Roads | Drinking Water | Solar Microgrids | Cold Storage,2.75,2.75,0.0,4
+V020,Gokak,4,Rural Roads | Micro-Irrigation | Solar Microgrids | Cold Storage,2.81,2.81,0.0,3
+V020,Gokak,4,Drinking Water | Micro-Irrigation | Solar Microgrids | Cold Storage,3.0,2.96,1.4,3
+V020,Gokak,5,Rural Roads | Drinking Water | Micro-Irrigation | Solar Microgrids | Cold Storage,2.9,2.87,1.0,4

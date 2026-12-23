@@ -1,0 +1,6 @@
+{
+  "name": "MS-DSP: Multi-Sector Decision Support Platform",
+  "description": "A simulation platform for calculating Social Return on Investment (SROI) for rural infrastructure projects in Karnataka.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API", "SROI Simulation", "Infrastructure Planning", "PDF Reporting"]
+}
