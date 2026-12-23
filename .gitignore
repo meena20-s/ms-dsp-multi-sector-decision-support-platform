@@ -6,3 +6,15 @@ coverage/
 *.log
 .env*
 !.env.example
+
+# Python
+__pycache__/
+.venv/
+*.pyc
+
+# SQLite temporary files
+*.sqlite-shm
+*.sqlite-wal
+
+# ZIP files
+/public/*.zip
